@@ -56755,7 +56755,9 @@
     "AffiliationID": "MI_GR_2612000_DRDAILY_01",
     "MissionTextMSID": "MISSION_DESC_ACTIVITY_00006",
     "Amount": 1,
-    "RewardIDs": [],
+    "RewardIDs": [
+      "MI_RW_PACK_PROMOC_002"
+    ],
     "LoopType": 2,
     "LoopCount": -1,
     "Secrecy": 0,
@@ -56884,9 +56886,7 @@
     "AffiliationID": "MI_GR_2612000_DRDAILY_01",
     "MissionTextMSID": "MISSION_DESC_ACTIVITY_00002",
     "Amount": 1,
-    "RewardIDs": [
-      "MI_RW_PACK_PROMOC_002"
-    ],
+    "RewardIDs": [],
     "LoopType": 2,
     "LoopCount": -1,
     "Secrecy": 0,

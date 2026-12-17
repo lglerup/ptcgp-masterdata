@@ -14,7 +14,7 @@
     "ItemID": "CP001_0020_00_000",
     "ExpansionID": "",
     "Amount": 1,
-    "ProbabilityPerMil": 150,
+    "ProbabilityPerMil": 800,
     "Schedule": "SC_EV_2612000_DR_RAM_01"
   },
   {
@@ -500,7 +500,7 @@
     "ItemID": "CP001_0020_00_000",
     "ExpansionID": "",
     "Amount": 1,
-    "ProbabilityPerMil": 80,
+    "ProbabilityPerMil": 510,
     "Schedule": "SC_EV_2612000_DR_RAM_01"
   },
   {
@@ -1004,7 +1004,7 @@
     "ItemID": "CP001_0020_00_000",
     "ExpansionID": "",
     "Amount": 1,
-    "ProbabilityPerMil": 200,
+    "ProbabilityPerMil": 1000,
     "Schedule": "SC_EV_2612000_DR_RAM_01"
   },
   {
@@ -1022,7 +1022,7 @@
     "ItemID": "CP001_0020_00_000",
     "ExpansionID": "",
     "Amount": 1,
-    "ProbabilityPerMil": 100,
+    "ProbabilityPerMil": 640,
     "Schedule": "SC_EV_2612000_DR_RAM_01"
   },
   {

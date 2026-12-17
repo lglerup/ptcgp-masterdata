@@ -142,5 +142,101 @@
     "SortOrderPriority": 10020100,
     "ExpansionID": "C2",
     "IsDefault": false
+  },
+  {
+    "RentalDeckID": "1010016",
+    "EnergyType": [
+      5
+    ],
+    "DeckCaseType": 5,
+    "MainCard": "101001601",
+    "MainCardSub1": "",
+    "MainCardSub2": "",
+    "RentalDeckNameMSID": "BATTLE_RENTAL_DECK_249",
+    "RentalDeckDescriptionMSID": "BATTLE_RENTAL_DECK_DESCRIPTION_1",
+    "ScheduleID": "SC_EV_2612000_DR_DECK_01",
+    "SortOrderPriority": 10020090,
+    "ExpansionID": "C2",
+    "IsDefault": false
+  },
+  {
+    "RentalDeckID": "1010017",
+    "EnergyType": [
+      6
+    ],
+    "DeckCaseType": 6,
+    "MainCard": "101001701",
+    "MainCardSub1": "",
+    "MainCardSub2": "",
+    "RentalDeckNameMSID": "BATTLE_RENTAL_DECK_250",
+    "RentalDeckDescriptionMSID": "BATTLE_RENTAL_DECK_DESCRIPTION_1",
+    "ScheduleID": "SC_EV_2612000_DR_DECK_01",
+    "SortOrderPriority": 10020080,
+    "ExpansionID": "C2",
+    "IsDefault": false
+  },
+  {
+    "RentalDeckID": "1010018",
+    "EnergyType": [
+      6
+    ],
+    "DeckCaseType": 3,
+    "MainCard": "101001803",
+    "MainCardSub1": "",
+    "MainCardSub2": "",
+    "RentalDeckNameMSID": "BATTLE_RENTAL_DECK_251",
+    "RentalDeckDescriptionMSID": "BATTLE_RENTAL_DECK_DESCRIPTION_1",
+    "ScheduleID": "SC_EV_2612000_DR_DECK_01",
+    "SortOrderPriority": 10020070,
+    "ExpansionID": "C2",
+    "IsDefault": false
+  },
+  {
+    "RentalDeckID": "1010019",
+    "EnergyType": [
+      4
+    ],
+    "DeckCaseType": 1,
+    "MainCard": "101001904",
+    "MainCardSub1": "",
+    "MainCardSub2": "",
+    "RentalDeckNameMSID": "BATTLE_RENTAL_DECK_252",
+    "RentalDeckDescriptionMSID": "BATTLE_RENTAL_DECK_DESCRIPTION_1",
+    "ScheduleID": "SC_EV_2612000_DR_DECK_01",
+    "SortOrderPriority": 10020060,
+    "ExpansionID": "C2",
+    "IsDefault": false
+  },
+  {
+    "RentalDeckID": "1010020",
+    "EnergyType": [
+      3
+    ],
+    "DeckCaseType": 3,
+    "MainCard": "101002007",
+    "MainCardSub1": "",
+    "MainCardSub2": "",
+    "RentalDeckNameMSID": "BATTLE_RENTAL_DECK_253",
+    "RentalDeckDescriptionMSID": "BATTLE_RENTAL_DECK_DESCRIPTION_1",
+    "ScheduleID": "SC_EV_2612000_DR_DECK_01",
+    "SortOrderPriority": 10020050,
+    "ExpansionID": "C2",
+    "IsDefault": false
+  },
+  {
+    "RentalDeckID": "1010021",
+    "EnergyType": [
+      8
+    ],
+    "DeckCaseType": 8,
+    "MainCard": "101002113",
+    "MainCardSub1": "",
+    "MainCardSub2": "",
+    "RentalDeckNameMSID": "BATTLE_RENTAL_DECK_254",
+    "RentalDeckDescriptionMSID": "BATTLE_RENTAL_DECK_DESCRIPTION_1",
+    "ScheduleID": "SC_EV_2612000_DR_DECK_01",
+    "SortOrderPriority": 10020040,
+    "ExpansionID": "C2",
+    "IsDefault": false
   }
 ]

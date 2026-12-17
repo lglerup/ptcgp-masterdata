@@ -5416,6 +5416,34 @@
     "IsNoClose": false
   },
   {
+    "ScheduleID": "SC_EV_2612000_DR_DECK_01",
+    "OpenAt": [
+      [
+        -1,
+        [
+          107,
+          55,
+          64,
+          224
+        ]
+      ],
+      0
+    ],
+    "CloseAt": [
+      [
+        -1,
+        [
+          107,
+          90,
+          147,
+          16
+        ]
+      ],
+      0
+    ],
+    "IsNoClose": false
+  },
+  {
     "ScheduleID": "SC_EV_2612000_DR_LIM_01",
     "OpenAt": [
       [

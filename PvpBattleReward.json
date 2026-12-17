@@ -53,7 +53,7 @@
     "ItemID": "CP001_0020_00_000",
     "ExpansionID": "C2",
     "Amount": 1,
-    "ProbabilityPerMil": 200
+    "ProbabilityPerMil": 1000
   },
   {
     "RewardID": "BT_RW_FILE_SP03_01",
